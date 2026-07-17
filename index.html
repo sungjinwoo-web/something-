@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌌 A Little Journey</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="stars"></div>
+    <div class="moon"></div>
+
+   <div class="container">
+
+    <h3 class="small-text">Welcome To</h3>
+
+    <h1>A Little Journey 🌌</h1>
+
+  <p class="subtitle">
+    A place where memories become stars...
+</p>
+
+<button class="start-btn">
+    Begin →
+</button>
+
+</div>
+
+<div class="story hidden">
+
+    <h2 id="typing-title"></h2>
+
+<p id="line1" class="hidden-text">
+    Every beautiful story starts...
+    With one small step.
+</p>
+
+<p id="line2" class="hidden-text">
+    And today...
+    This little journey begins with you. 🌺
+</p>
+
+<button id="next-btn" class="hidden-text">
+    Next →
+</button>
+
+
+</div>
+<div id="photo-card" class="photo-card hidden">
+
+    <div class="photo-frame">
+
+        <img src="images/photo1.jpg" id="memory-photo">
+
+    </div>
+   <div class="memory-content">
+
+  <p class="memory-number">✦ Chapter • 01 / 08</p>
+
+    <h2 id="memory-heading"></h2>
+
+    <p id="memory-message"></p>
+
+    <button id="card-next">
+        Next →
+    </button>
+
+</div>
+
+
+</div>
+<div id="surprise-page" class="story hidden">
+
+    <h2 id="surprise-title">
+        A Little Surprise ✨
+    </h2>
+
+    <p id="surprise-text">
+
+        Every memory we keep...
+        quietly becomes a little star.
+
+        <br><br>
+
+        Thank you for being a part of this little journey. 🌙
+
+    </p>
+
+    <button id="final-btn">
+        One Last Thing →
+    </button>
+
+</div>
+
+
+
+<div id="final-page" class="story hidden">
+
+    <h2 id="final-title">
+        Happy Birthday 🎂
+    </h2>
+
+    <p id="final-message"></p>
+
+    <button id="gift-btn">
+        Open Your Gift 🎁
+    </button>
+
+</div>
+<div id="gift-page" class="story hidden">
+
+<div id="loading-message">
+
+    <h2 id="loading-title">
+        ✨ Opening your surprise...
+    </h2>
+
+    <p id="loading-text"></p>
+
+</div>
+
+    <div id="gift-content" style="display:none;">
+
+    <div class="gift-box" id="gift-box">
+        🎁
+    </div>
+
+    <p class="gift-text">
+        Tap the gift... 😊
+    </p>
+
+</div>
+
+<div id="letter-page" style="display:none;">
+
+    <div class="letter">
+
+        <h2>💌</h2>
+
+        <p id="letter-text"></p>
+
+    </div>
+
+</div>
+</div>
+<div id="ending-page" class="story hidden">
+
+    <div class="ending-card">
+
+        <h2 id="ending-line1"></h2>
+
+        <h2 id="ending-line2"></h2>
+
+        <h2 id="ending-line3"></h2>
+
+        <p id="ending-sign"></p>
+
+    </div>
+
+</div>
+<audio id="bgMusic">
+    <source src="music/bg.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
