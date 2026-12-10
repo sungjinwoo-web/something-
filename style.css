@@ -1077,3 +1077,271 @@ ENDING PAGE
     display:flex;
 
 }
+
+/* ==========================
+   MOBILE RESPONSIVE LAYOUT
+   Keeps the original visual style while fitting small screens.
+========================== */
+
+@media (max-width: 700px) {
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+    }
+
+    html {
+        min-height: 100%;
+        -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+        width: 100%;
+        height: auto;
+        min-height: 100vh;
+        min-height: 100svh;
+        padding: 24px 14px;
+        overflow-x: hidden;
+        overflow-y: auto;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .container {
+        width: min(100%, 520px);
+        padding: 28px 20px;
+        margin: auto 0;
+    }
+
+    h1 {
+        font-size: clamp(30px, 8vw, 42px);
+        line-height: 1.2;
+        overflow-wrap: anywhere;
+    }
+
+    .small-text {
+        font-size: 14px;
+        letter-spacing: 3px;
+    }
+
+    .subtitle {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .moon {
+        width: 76px;
+        height: 76px;
+        top: 18px;
+        right: 18px;
+        opacity: .72;
+    }
+
+    .moon::before {
+        width: 16px;
+        height: 16px;
+        top: 18px;
+        left: 20px;
+        box-shadow:
+            23px 13px rgba(170,170,170,.25),
+            10px 36px rgba(170,170,170,.28),
+            36px 33px rgba(170,170,170,.22);
+    }
+
+    .start-btn,
+    #next-btn,
+    #card-next,
+    #final-btn,
+    #gift-btn {
+        min-height: 46px;
+        padding: 12px 25px;
+        font-size: 15px;
+        touch-action: manipulation;
+    }
+
+    .story {
+        width: calc(100% - 28px);
+        max-width: 560px;
+        max-height: calc(100svh - 36px);
+        padding: 16px 8px;
+        overflow-x: hidden;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+    }
+
+    .story h2,
+    #memory-title,
+    .memory-content h2 {
+        font-size: clamp(27px, 7vw, 36px);
+        line-height: 1.25;
+        overflow-wrap: anywhere;
+    }
+
+    .story p,
+    #memory-text,
+    .memory-content p,
+    #surprise-text,
+    #final-message,
+    .gift-text,
+    .letter p {
+        font-size: 15px;
+        line-height: 1.8;
+        overflow-wrap: anywhere;
+    }
+
+    .photo-card,
+    .photo-card.show {
+        width: 100%;
+        max-height: calc(100svh - 28px);
+        flex-direction: column;
+        justify-content: flex-start;
+        gap: 16px;
+        padding: 12px 4px 24px;
+        margin: auto;
+        overflow-x: hidden;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+    }
+
+    .photo-frame {
+        width: min(66vw, 230px);
+        height: min(36svh, 250px);
+        min-height: 160px;
+        flex: 0 0 auto;
+        margin: 0 auto;
+    }
+
+    .memory-content {
+        width: 100%;
+        max-width: 440px;
+        margin: 0 auto;
+        padding: 22px 18px;
+        border-radius: 22px;
+    }
+
+    .memory-number {
+        font-size: 11px;
+        letter-spacing: 2px;
+        line-height: 1.6;
+        margin-bottom: 4px;
+    }
+
+    #surprise-title {
+        font-size: clamp(30px, 8vw, 42px);
+    }
+
+    #surprise-text {
+        margin-top: 18px;
+    }
+
+    #final-title {
+        font-size: clamp(34px, 9vw, 46px);
+    }
+
+    #final-message {
+        margin: 22px auto;
+    }
+
+    .gift-box {
+        font-size: clamp(76px, 22vw, 100px);
+    }
+
+    .gift-text {
+        margin-top: 18px;
+    }
+
+    .letter {
+        width: 100%;
+        max-width: 100%;
+        padding: 24px 18px;
+        border-radius: 22px;
+    }
+
+    .letter h2 {
+        font-size: 42px;
+    }
+
+    #letter-page {
+        width: 100%;
+        min-height: 0;
+        padding: 12px 0 24px;
+    }
+
+    .ending-card {
+        width: 100%;
+        padding: 28px 18px;
+        border-radius: 22px;
+    }
+
+    .ending-card h2 {
+        font-size: clamp(25px, 6.5vw, 34px);
+        line-height: 1.35;
+        overflow-wrap: anywhere;
+    }
+
+    .ending-card p {
+        font-size: 15px;
+        line-height: 1.8;
+        letter-spacing: 1px;
+    }
+}
+
+/* Short screens in landscape orientation */
+@media (max-width: 900px) and (max-height: 500px) {
+    body {
+        min-height: 100svh;
+        padding: 12px;
+    }
+
+    .moon {
+        width: 58px;
+        height: 58px;
+        top: 10px;
+        right: 12px;
+    }
+
+    .story {
+        max-height: calc(100svh - 20px);
+    }
+
+    .photo-card,
+    .photo-card.show {
+        flex-direction: row;
+        align-items: center;
+        gap: 16px;
+        max-height: calc(100svh - 20px);
+    }
+
+    .photo-frame {
+        width: min(32vw, 190px);
+        height: min(72svh, 220px);
+        min-height: 120px;
+    }
+
+    .memory-content {
+        max-width: 60%;
+        padding: 16px;
+    }
+
+    .memory-content h2 {
+        font-size: 25px;
+    }
+
+    .memory-content p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+}
+
+/* Respect users who prefer less animation */
+@media (prefers-reduced-motion: reduce) {
+    .container,
+    .star,
+    .gift-box,
+    .photo-card,
+    .memory-content,
+    .photo-frame {
+        animation: none !important;
+        transition-duration: .01ms !important;
+    }
+}
